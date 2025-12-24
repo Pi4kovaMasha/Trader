@@ -1,0 +1,30 @@
+﻿<Window x:Class="Trader.class_.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Авторизация - ООО «Обувь»" Height="450" Width="500"
+        FontFamily="Times New Roman" FontSize="14"
+        Icon="/products/icon.ico"
+        Background="White">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="#7FFF00" Padding="20">
+            <TextBlock Text="Вход в систему" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center"/>
+        </Border>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center" Width="300">
+            <TextBlock Text="Логин:"/>
+            <TextBox x:Name="TbxLogin" Height="30" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Пароль:"/>
+            <PasswordBox x:Name="TbxPass" Height="30" Margin="0,0,0,20"/>
+
+            <Button x:Name="BtnLogin" Content="Войти" Height="40" Margin="0,0,0,10" Click="BtnLogin_Click" Background="#00FA9A"/>
+
+            <Button x:Name="BtnGuest" Content="Войти как гость" Height="30" Background="#7FFF00" Click="BtnGuest_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
